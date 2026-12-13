@@ -12,7 +12,7 @@ namespace RegistrationManager
         public static readonly byte[] ServerKey = new byte[] { 2, 4, 6, 8, 10, 12, 14, 16 };
         public static readonly byte[] ServerIV = new byte[] { 18, 20, 22, 24, 26, 28, 30, 32 };
 
-        public static readonly DateTime ExpiryDate = new DateTime(2026, 12, 31, 23, 59, 59);
+        public static readonly DateTime ExpiryDate = new DateTime(2027, 12, 31, 23, 59, 59);
 
         public const string InvalidNotice = "插件未注册或已过有效期！";
     }

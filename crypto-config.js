@@ -5,6 +5,6 @@ window.CRYPTO_CONFIG = {
   CLIENT_IV: CryptoJS.enc.Utf8.parse(String.fromCharCode(17, 19, 21, 23, 25, 27, 29, 31)),
   SERVER_KEY: CryptoJS.enc.Utf8.parse(String.fromCharCode(2, 4, 6, 8, 10, 12, 14, 16)),
   SERVER_IV: CryptoJS.enc.Utf8.parse(String.fromCharCode(18, 20, 22, 24, 26, 28, 30, 32)),
-  EXPIRY_DATE: "2026-12-31T23:59:59",
+  EXPIRY_DATE: "2027-12-31T23:59:59",
   INVALID_NOTICE: "插件未注册或已过有效期！"
 };

@@ -20,4 +20,17 @@
     <Exec Command="python &quot;$(MSBuildProjectDirectory)\..\..\tools\generate_crypto.py&quot;" />
   </Target>
 
+  <PropertyGroup>
+    <DeployDir Condition="'$(DeployDir)' == ''">$(APPDATA)\Grasshopper\Libraries\IronMan</DeployDir>
+  </PropertyGroup>
+
+  <Target Name="DeployToIronMan" AfterTargets="Build">
+    <Message Text="=== 部署开始 ===" Importance="high" />
+    <Message Text="源: $(TargetPath)" Importance="high" />
+    <Message Text="目标: $(DeployDir)" Importance="high" />
+    <MakeDir Directories="$(DeployDir)" Condition="!Exists('$(DeployDir)')" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DeployDir)" OverwriteReadOnlyFiles="true" />
+    <Message Text="=== 部署完成 ===" Importance="high" />
+  </Target>
+
 </Project>
